@@ -1,5 +1,7 @@
 # Item icons for 1Password
 
+![Twelve colourful icon tiles in a row](assets/hero.png)
+
 Twelve matching icons for the 1Password item types that developers keep most: API credentials, SSH keys, environment files, servers, databases and more. Each one is a 512 × 512 PNG with a transparent background.
 
 ![All twelve icons](assets/preview.png)
